@@ -1,0 +1,91 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "identifier": "lily@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "78b5",
+      "identifier": "xyz@gmail.com"
+    },
+    {
+      "id": "c628",
+      "identifier": "mayuri@gmail.com"
+    },
+    {
+      "id": "92a2c533",
+      "identifier": "tira@gmail.com"
+    },
+    {
+      "id": "0ffd4366",
+      "identifier": "123@gmail.com"
+    },
+    {
+      "id": "8adab493",
+      "identifier": "krishna@gmail.com"
+    },
+    {
+      "id": "210008a3",
+      "identifier": "ganesha@gmail.com"
+    },
+    {
+      "id": "ec755c8e",
+      "identifier": "krish@gmail.com"
+    },
+    {
+      "id": "50f51348",
+      "identifier": "ShreeRam@gmail.com"
+    },
+    {
+      "id": "530d53a9",
+      "identifier": "Pavi@gmail.com"
+    },
+    {
+      "id": "2b7539ce",
+      "identifier": "Chitra@gmail.com"
+    },
+    {
+      "id": "93717bb5",
+      "identifier": "harish@gmail.com"
+    },
+    {
+      "id": "e1cd22dc",
+      "identifier": "subashree@gmail.com"
+    },
+    {
+      "id": "db8bf303",
+      "identifier": "Aradhana@gmail.com"
+    },
+    {
+      "id": "5e2b92ae",
+      "identifier": "madhan@gmail.com"
+    },
+    {
+      "id": "c0d570ad",
+      "identifier": "royal@gmail.com",
+      "cart": []
+    },
+    {
+      "id": "30237c64",
+      "identifier": "nayan@gmail.com",
+      "cart": []
+    },
+    {
+      "id": "c95f1725",
+      "identifier": "tamizh@gmail.com",
+      "cart": []
+    },
+    {
+      "id": "dab25044",
+      "identifier": "riyal@gamil.com",
+      "cart": []
+    },
+    {
+      "id": "74279475",
+      "identifier": "kavi@gmail.com",
+      "cart": []
+    }
+  ],
+  "cart": []
+}
